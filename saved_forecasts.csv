@@ -1,0 +1,89 @@
+method,run,series,2025-01,2025-02,2025-03,2025-04,2025-05,2025-06,RMSE
+Chronos-Large,1,Susceptible,224.81,252.72,272.87,277.52,280.62,300.78,350.115
+Chronos-Large,1,Exposed,199.36,199.36,210.31,223.46,226.74,227.84,310.903
+Chronos-Large,1,Infected,50.91,52.84,54.45,54.62,49.94,49.94,15.4977
+Chronos-Large,1,Hospitalized,43.98,47.08,40.89,45.6,47.08,47.08,12.0863
+Chronos-Large,1,Home-treatment,5.51,6.03,6.03,2.98,4.02,2.49,5.0684
+Chronos-Large,1,Recovered Class,49.04,49.04,42.45,42.91,40.52,49.49,11.9736
+Chronos-Large,1,Death,2.0,2.0,2.0,2.5,3.0,2.0,1.4843
+Chronos-Large,1,Re-treatment,1.0,0.0,1.0,1.0,0.0,0.0,0.4082
+STL + Chronos-Large,1,Susceptible,411.21,502.11,789.49,595.78,703.41,508.59,151.5606
+STL + Chronos-Large,1,Exposed,329.67,394.87,579.28,446.17,588.56,364.9,131.3623
+STL + Chronos-Large,1,Infected,49.38,46.68,55.47,48.94,58.76,43.71,16.9469
+STL + Chronos-Large,1,Hospitalized,46.23,36.06,43.8,37.98,46.81,34.03,16.613
+STL + Chronos-Large,1,Home-treatment,10.21,7.02,6.84,7.83,6.87,2.95,3.2504
+STL + Chronos-Large,1,Recovered Class,29.62,49.41,37.52,38.71,38.9,31.49,18.1952
+STL + Chronos-Large,1,Death,0.83,2.04,1.67,1.29,1.81,0.89,1.2948
+STL + Chronos-Large,1,Re-treatment,1.67,1.54,0.65,0.58,1.47,1.47,0.9462
+Chronos-Large,2,Susceptible,221.71,279.07,308.53,291.48,311.63,303.88,332.5064
+Chronos-Large,2,Exposed,207.02,209.22,215.79,251.93,235.5,230.03,299.6135
+Chronos-Large,2,Infected,48.98,47.53,49.46,48.01,47.04,50.43,18.24
+Chronos-Large,2,Hospitalized,47.08,49.56,49.56,48.57,48.07,49.06,9.476
+Chronos-Large,2,Home-treatment,5.51,6.03,4.99,4.02,4.02,2.98,5.0368
+Chronos-Large,2,Recovered Class,42.45,43.02,38.48,39.5,37.91,39.96,16.2766
+Chronos-Large,2,Death,2.0,2.0,2.0,1.5,1.0,2.0,1.0982
+Chronos-Large,2,Re-treatment,0.0,0.5,0.0,0.0,1.0,1.0,0.9354
+STL + Chronos-Large,2,Susceptible,411.21,495.84,778.52,587.95,684.61,485.08,149.8245
+STL + Chronos-Large,2,Exposed,337.52,406.09,603.95,455.15,606.51,371.63,130.4426
+STL + Chronos-Large,2,Infected,48.9,47.32,53.55,47.34,58.12,44.19,17.2405
+STL + Chronos-Large,2,Hospitalized,45.0,39.0,45.75,39.09,47.54,35.87,15.4645
+STL + Chronos-Large,2,Home-treatment,10.01,7.22,7.12,8.07,6.95,2.74,3.2693
+STL + Chronos-Large,2,Recovered Class,31.75,51.65,39.42,40.28,43.72,35.08,15.5306
+STL + Chronos-Large,2,Death,0.92,1.93,1.65,1.12,1.69,0.79,1.2253
+STL + Chronos-Large,2,Re-treatment,1.7,1.57,0.66,0.59,1.49,1.48,0.9572
+Chronos-Large,3,Susceptible,232.56,272.87,297.68,299.23,272.87,271.32,342.1047
+Chronos-Large,3,Exposed,196.07,214.69,222.36,213.6,209.22,216.88,313.8141
+Chronos-Large,3,Infected,48.01,50.43,51.88,47.53,45.59,48.01,18.5569
+Chronos-Large,3,Hospitalized,43.12,46.09,44.11,44.6,46.09,45.6,12.5701
+Chronos-Large,3,Home-treatment,5.99,4.99,4.99,2.98,2.98,3.5,5.2301
+Chronos-Large,3,Recovered Class,40.98,40.07,43.93,39.5,42.0,44.04,15.4217
+Chronos-Large,3,Death,2.0,2.0,2.0,2.0,1.0,2.0,1.1536
+Chronos-Large,3,Re-treatment,0.0,0.0,1.0,0.0,0.0,0.0,0.7071
+STL + Chronos-Large,3,Susceptible,414.34,498.98,783.22,587.95,681.47,496.05,150.2837
+STL + Chronos-Large,3,Exposed,334.16,407.21,597.22,461.87,603.15,386.21,127.7715
+STL + Chronos-Large,3,Infected,51.62,46.36,54.51,49.26,56.68,42.59,17.0001
+STL + Chronos-Large,3,Hospitalized,43.41,37.04,45.51,42.75,49.25,37.7,15.1053
+STL + Chronos-Large,3,Home-treatment,10.33,7.39,7.0,8.35,6.83,2.91,3.2374
+STL + Chronos-Large,3,Recovered Class,30.07,49.41,37.52,37.48,38.79,30.6,18.3549
+STL + Chronos-Large,3,Death,0.89,1.89,1.64,1.25,1.72,0.9,1.2277
+STL + Chronos-Large,3,Re-treatment,1.69,1.53,0.59,0.57,1.45,1.4,0.9278
+Chronos-Large,4,Susceptible,235.66,263.57,271.32,306.98,303.88,331.79,333.5269
+Chronos-Large,4,Exposed,205.93,238.79,203.74,225.65,217.98,232.22,304.2113
+Chronos-Large,4,Infected,46.08,50.43,48.98,49.46,48.49,49.46,18.3373
+Chronos-Large,4,Hospitalized,44.98,47.08,47.08,45.47,45.6,49.06,11.2742
+Chronos-Large,4,Home-treatment,8.04,6.03,5.51,4.99,4.02,3.5,4.2608
+Chronos-Large,4,Recovered Class,46.88,38.48,41.09,45.52,44.04,41.43,16.0484
+Chronos-Large,4,Death,2.0,3.0,2.0,2.0,2.5,1.5,1.5529
+Chronos-Large,4,Re-treatment,0.0,1.0,0.0,0.0,0.0,0.0,0.7071
+STL + Chronos-Large,4,Susceptible,411.21,508.38,795.75,592.65,694.01,496.05,152.3481
+STL + Chronos-Large,4,Exposed,333.04,398.24,587.13,450.66,590.81,382.85,129.9044
+STL + Chronos-Large,4,Infected,50.82,47.0,54.51,48.62,58.44,42.91,16.8529
+STL + Chronos-Large,4,Hospitalized,46.59,39.49,46.24,41.04,49.62,38.31,13.9237
+STL + Chronos-Large,4,Home-treatment,9.81,7.14,6.8,7.75,6.83,2.78,3.3449
+STL + Chronos-Large,4,Recovered Class,31.75,51.43,37.85,39.38,41.37,33.85,16.4056
+STL + Chronos-Large,4,Death,0.94,2.05,1.81,1.35,1.94,0.98,1.2979
+STL + Chronos-Large,4,Re-treatment,1.68,1.57,0.66,0.6,1.45,1.42,0.9283
+Chronos-Large,5,Susceptible,235.66,277.52,293.03,302.33,317.83,311.63,327.9484
+Chronos-Large,5,Exposed,170.88,197.17,189.5,184.02,186.21,174.16,340.0284
+Chronos-Large,5,Infected,48.98,50.91,48.49,50.43,49.94,48.49,17.3843
+Chronos-Large,5,Hospitalized,49.06,49.06,46.09,46.59,41.51,41.88,12.2771
+Chronos-Large,5,Home-treatment,6.99,6.51,4.99,4.02,4.02,4.5,4.423
+Chronos-Large,5,Recovered Class,41.43,39.05,42.0,35.08,38.48,39.5,17.238
+Chronos-Large,5,Death,1.0,1.5,2.0,2.0,2.0,1.0,1.2408
+Chronos-Large,5,Re-treatment,0.0,1.0,0.5,0.0,0.0,0.0,0.6124
+STL + Chronos-Large,5,Susceptible,411.21,497.41,786.35,597.35,694.01,508.59,151.2557
+STL + Chronos-Large,5,Exposed,331.92,396.0,588.25,476.46,597.54,373.88,126.8803
+STL + Chronos-Large,5,Infected,49.86,45.88,51.31,45.9,56.36,38.43,19.1147
+STL + Chronos-Large,5,Hospitalized,45.13,37.9,45.26,40.55,49.62,36.23,15.1205
+STL + Chronos-Large,5,Home-treatment,9.89,6.9,6.88,7.71,6.87,2.78,3.3255
+STL + Chronos-Large,5,Recovered Class,29.85,50.76,39.76,39.16,40.14,32.95,17.124
+STL + Chronos-Large,5,Death,0.99,2.01,1.7,1.26,1.77,0.92,1.2387
+STL + Chronos-Large,5,Re-treatment,1.67,1.52,0.61,0.54,1.47,1.41,0.9358
+TFT,1,Infected,53.32,51.45,55.5,38.29,52.88,46.49,17.1869
+TFT,1,Hospitalized,43.08,42.68,42.94,42.7,43.29,42.98,14.3528
+TFT,1,Susceptible,446.58,476.49,472.93,504.23,271.74,421.69,214.329
+TFT,1,Re-treatment,1.01,1.5,0.73,0.0,1.12,1.36,0.8573
+TFT,1,Home-treatment,8.99,6.65,8.84,7.77,5.91,6.04,2.3972
+TFT,1,Exposed,299.98,389.74,264.13,243.36,359.33,304.9,218.9196
+TFT,1,Death,2.51,3.43,1.31,2.6,3.92,2.59,2.0684
+TFT,1,Recovered Class,26.26,45.21,35.34,44.22,52.27,33.96,18.0539
